@@ -1,0 +1,154 @@
+{
+  "version": "shipped-1",
+  "values": [
+    {
+      "key": "price_earth_4_6",
+      "value": 1
+    },
+    {
+      "key": "goods_earth_4_6",
+      "value": 1
+    },
+    {
+      "key": "price_earth_7_9",
+      "value": 1
+    },
+    {
+      "key": "goods_earth_7_9",
+      "value": 1
+    },
+    {
+      "key": "price_earth_10_12",
+      "value": 1
+    },
+    {
+      "key": "goods_earth_10_12",
+      "value": 1
+    },
+    {
+      "key": "price_quantum",
+      "value": 1
+    },
+    {
+      "key": "goods_quantum",
+      "value": 1
+    },
+    {
+      "key": "price_rocket",
+      "value": 1
+    },
+    {
+      "key": "goods_rocket",
+      "value": 1
+    },
+    {
+      "key": "price_mars_rocket",
+      "value": 1
+    },
+    {
+      "key": "goods_mars_rocket",
+      "value": 1
+    },
+    {
+      "key": "fuel_mars_launch",
+      "value": 1
+    },
+    {
+      "key": "price_dome",
+      "value": 1
+    },
+    {
+      "key": "goods_dome",
+      "value": 1
+    },
+    {
+      "key": "price_reactor",
+      "value": 1
+    },
+    {
+      "key": "goods_reactor",
+      "value": 1
+    },
+    {
+      "key": "fuel_reactor",
+      "value": 1
+    },
+    {
+      "key": "price_moon_machines",
+      "value": 1
+    },
+    {
+      "key": "price_mars_machines",
+      "value": 1
+    },
+    {
+      "key": "rebuild_keep_behind",
+      "value": 3
+    },
+    {
+      "key": "core_sale_bonus",
+      "value": 1
+    },
+    {
+      "key": "calendar_minutes_scale",
+      "value": 1
+    },
+    {
+      "key": "calendar_jelly_day3",
+      "value": 2
+    },
+    {
+      "key": "calendar_jelly_day7",
+      "value": 5
+    },
+    {
+      "key": "task_money_scale",
+      "value": 1
+    },
+    {
+      "key": "landmark_money_hours",
+      "value": 0.5
+    },
+    {
+      "key": "siege_income_scale",
+      "value": 1
+    },
+    {
+      "key": "supply_drop_seconds",
+      "value": 600
+    },
+    {
+      "key": "supply_drop_cooldown_seconds",
+      "value": 600
+    },
+    {
+      "key": "colony_boost_minutes_per_ad",
+      "value": 30
+    },
+    {
+      "key": "inter_min_play_minutes",
+      "value": 15
+    },
+    {
+      "key": "inter_gap_seconds",
+      "value": 300
+    },
+    {
+      "key": "inter_session_cap",
+      "value": 2
+    },
+    {
+      "key": "inter_day_cap",
+      "value": 6
+    },
+    {
+      "key": "inter_first_session",
+      "value": 2
+    },
+    {
+      "key": "inter_rewarded_session_cap",
+      "value": 2
+    }
+  ],
+  "skills": []
+}
